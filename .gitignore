@@ -1,0 +1,6 @@
+.env
+.venv
+*.sql
+docs
+__pycache__
+

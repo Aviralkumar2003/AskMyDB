@@ -1,0 +1,6 @@
+fastmcp
+psycopg[binary,pool]
+python-dotenv
+pydantic-settings
+Faker
+sqlglot
